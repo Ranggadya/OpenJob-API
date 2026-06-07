@@ -1,0 +1,10 @@
+{
+  "defaultEnv": "default",
+  "default": {
+    "user": { "env": "PGUSER" },
+    "password": { "env": "PGPASSWORD" },
+    "database": { "env": "PGDATABASE" },
+    "host": { "env": "PGHOST" },
+    "port": { "env": "PGPORT" }
+  }
+}
